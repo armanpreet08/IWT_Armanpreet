@@ -1,0 +1,12 @@
+body{
+    background-color: lightcyan;
+}
+h1{
+    font-style: italic;
+    color: red;
+}
+p{
+    background-color: yellowgreen;
+    text-align: center;
+    font-style: oblique;
+}
