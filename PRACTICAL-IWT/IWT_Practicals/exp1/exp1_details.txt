@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 1
+
+AIM
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+DESCRIPTION
+The web works on a request-response model: a client (browser) sends an HTTP request to a server, which returns an HTTP response containing the requested resource. This practical explains the architecture and uses the browser's Developer Tools to inspect real requests and responses.
+
+CONCEPTS / ELEMENTS COVERED
+Client, server, URL, DNS, HTTP/HTTPS, request methods (GET/POST), request and response headers, status codes (200, 301, 404, 500), Network tab

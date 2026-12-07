@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 3
+
+AIM
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+DESCRIPTION
+Semantic elements describe the meaning of the content they hold, which improves readability, maintainability and accessibility. This practical builds a department webpage using them.
+
+CONCEPTS / ELEMENTS COVERED
+<header>, <nav>, <section>, <article>, <aside>, <footer>, <main>, difference between semantic and non-semantic (<div>) elements

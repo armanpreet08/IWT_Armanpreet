@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 23
+
+AIM
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+DESCRIPTION
+Websites need regular maintenance to remain correct, secure and usable. This practical updates and checks the deployed website.
+
+CONCEPTS / ELEMENTS COVERED
+Content updates, broken-link checking, HTML/CSS validation, accessibility checks, responsive testing, commit and push changes

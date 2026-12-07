@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 2
+
+AIM
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+DESCRIPTION
+This practical creates a simple personal profile webpage that shows the basic skeleton of an HTML5 document along with commonly used text elements.
+
+CONCEPTS / ELEMENTS COVERED
+<!DOCTYPE html>, <html>, <head>, <title>, <body>, headings <h1>-<h6>, paragraph <p>, bold/italic/underline text, <br>, <hr>, comments, anchor tag <a>

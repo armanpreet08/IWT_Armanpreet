@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 8
+
+AIM
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+DESCRIPTION
+Meta tags, a proper title and good page structure help search engines understand a page and improve its visibility. This practical prepares an online course page following basic SEO practices.
+
+CONCEPTS / ELEMENTS COVERED
+<title>, meta charset, meta description, meta keywords, meta author, meta viewport, favicon <link rel="icon">, semantic elements, heading hierarchy, descriptive link text, image alt text

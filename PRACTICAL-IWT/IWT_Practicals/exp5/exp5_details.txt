@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 5
+
+AIM
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+DESCRIPTION
+This practical shows how to add multimedia to a webpage using native HTML5 elements without any plug-ins.
+
+CONCEPTS / ELEMENTS COVERED
+<img> (src, alt, width, height), <audio> and <video> (controls, autoplay, loop, muted, poster), <source>, <figure> and <figcaption>

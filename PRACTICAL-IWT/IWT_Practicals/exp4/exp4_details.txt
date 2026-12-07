@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 4
+
+AIM
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+DESCRIPTION
+This practical presents course information in an organised manner using lists and tables, with links for moving around the page and the site.
+
+CONCEPTS / ELEMENTS COVERED
+Ordered list <ol>, unordered list <ul>, nested lists, <li>, table <table>/<tr>/<th>/<td>, rowspan and colspan, hyperlinks, in-page navigation using id and #anchor

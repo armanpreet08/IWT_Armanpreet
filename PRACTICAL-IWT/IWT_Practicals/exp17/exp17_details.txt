@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 17
+
+AIM
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+DESCRIPTION
+CSS transforms, transitions and animations add movement and interactivity to a website.
+
+CONCEPTS / ELEMENTS COVERED
+transform (translate, rotate, scale, skew), transition (property, duration, timing-function, delay), @keyframes, animation (name, duration, iteration-count, direction)

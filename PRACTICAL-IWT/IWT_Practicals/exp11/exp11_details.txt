@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 11
+
+AIM
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+DESCRIPTION
+CSS controls how HTML looks. This practical applies CSS in three ways and compares them.
+
+CONCEPTS / ELEMENTS COVERED
+Inline CSS (style attribute), internal CSS (<style>), external CSS (.css file with <link>), selectors, colours (name, HEX, RGB, HSL), units (px, em, rem, %), font-family, font-size, text-align, text-decoration

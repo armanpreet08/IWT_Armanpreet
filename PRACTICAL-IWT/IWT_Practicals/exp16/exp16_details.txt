@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 16
+
+AIM
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+DESCRIPTION
+Pseudo-classes style an element in a particular state and pseudo-elements style a part of an element. ::before and ::after can add content using CSS alone.
+
+CONCEPTS / ELEMENTS COVERED
+Pseudo-classes (:hover, :focus, :active, :first-child, :last-child, :nth-child()), pseudo-elements (::before, ::after, ::first-letter, ::first-line), content property

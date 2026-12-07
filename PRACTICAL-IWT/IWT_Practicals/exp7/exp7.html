@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: lightblue;
+            padding: 20px;
+            margin: 0;
+        }
+
+        form {
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        input, select, textarea {
+            box-sizing: border-box;
+            max-width: 100%;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name"
+               minlength="3" maxlength="40"
+               pattern="[A-Za-z ]+"
+               title="Enter letters and spaces only"
+               required>
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="example@gmail.com"
+               required>
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"
+               minlength="8" maxlength="20"
+               placeholder="Minimum 8 characters"
+               required>
+        <br><br>
+
+        <label for="phone">Mobile Number:</label><br>
+        <input type="tel" id="phone" name="phone"
+               pattern="[0-9]{10}"
+               minlength="10" maxlength="10"
+               placeholder="Enter 10-digit mobile number"
+               title="Enter exactly 10 digits"
+               required>
+        <br><br>
+
+        <label for="age">Age:</label><br>
+        <input type="number" id="age" name="age"
+               min="16" max="30" required>
+        <br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+        <br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender"
+               value="Male" required>
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender"
+               value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender"
+               value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course" required>
+            <option value="">--Select Course--</option>
+            <option value="CSE">B.Tech CSE</option>
+            <option value="IT">B.Tech IT</option>
+            <option value="ECE">B.Tech ECE</option>
+            <option value="BCA">BCA</option>
+        </select>
+        <br><br>
+
+
+        <label>Hobbies:</label><br>
+        <input type="checkbox" name="hobby" value="Reading">
+        Reading
+
+        <input type="checkbox" name="hobby" value="Sports">
+        Sports
+
+        <input type="checkbox" name="hobby" value="Music">
+        Music
+        <br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address"
+                  rows="2" minlength="8"
+                  maxlength="30"
+                  placeholder="Enter your address"
+                  required></textarea>
+        <br><br>
+
+
+        <input type="checkbox" id="terms" name="terms"
+               value="accepted" required>
+        <label for="terms">
+            I accept the terms and conditions
+        </label>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+</body>
+</html>

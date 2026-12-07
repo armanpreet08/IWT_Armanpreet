@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 20
+
+AIM
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+DESCRIPTION
+Debugging is the process of finding and fixing errors. This practical corrects alignment problems, broken links and HTML/CSS errors in a college website.
+
+CONCEPTS / ELEMENTS COVERED
+Developer Tools (Elements, Console, Network tabs), inspecting and editing CSS live, broken link detection, W3C HTML Validator, W3C CSS Validator (Jigsaw), common errors (unclosed tags, wrong paths, invalid properties)

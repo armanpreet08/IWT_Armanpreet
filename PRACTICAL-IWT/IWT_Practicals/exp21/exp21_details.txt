@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 21
+
+AIM
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+DESCRIPTION
+Testing across browsers and screen sizes finds compatibility problems, and optimization reduces page load time.
+
+CONCEPTS / ELEMENTS COVERED
+Cross-browser testing (Chrome, Firefox, Edge), responsive testing, image optimization (compression, correct format, size), CSS minification, lazy loading, Lighthouse report, load time

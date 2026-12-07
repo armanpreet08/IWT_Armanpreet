@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 10
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+DESCRIPTION
+Accessibility ensures that people with different abilities, including those using screen readers or only a keyboard, can use a webpage. This practical improves the earlier webpage for accessibility.
+
+CONCEPTS / ELEMENTS COVERED
+Semantic elements, <label for>, alt text, ARIA attributes (aria-label, role), tabindex, skip link, keyboard navigation, focus visibility, colour contrast, lang attribute

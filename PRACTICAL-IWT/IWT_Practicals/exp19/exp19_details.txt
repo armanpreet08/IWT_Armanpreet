@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 19
+
+AIM
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+DESCRIPTION
+This practical builds a student portal interface using Bootstrap's prebuilt components.
+
+CONCEPTS / ELEMENTS COVERED
+Navbar (navbar-expand, toggler, collapse), forms (form-control, form-label), buttons (btn, btn-primary), cards (card, card-body), grid (row, col), responsive navigation

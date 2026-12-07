@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 15
+
+AIM
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+DESCRIPTION
+Responsive design makes a webpage adapt to different screen sizes. This practical builds a news portal layout that works on mobile, tablet and desktop.
+
+CONCEPTS / ELEMENTS COVERED
+Viewport meta tag, relative units (%, em, rem), viewport units (vw, vh), breakpoints, media queries (@media), mobile-first approach, flexible images (max-width: 100%)

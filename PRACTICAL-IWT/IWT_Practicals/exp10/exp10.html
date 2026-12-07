@@ -1,0 +1,134 @@
+<DOCTYPE html>
+<html>
+<head>
+  <title>Accessible College Webpage</title>
+</head>
+<style>
+    body{
+        background-color: lightsalmon;
+    }
+</style>
+
+<body bgcolor="white">
+
+  <h1 align="center">College Information Page</h1>
+
+  <p align="center">
+    This page uses simple features to make information easier to use.
+  </p>
+
+  <hr>
+
+  <nav>
+    <a href="#about">About</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#accessibility">Accessibility</a> |
+    <a href="#contact">Contact</a>
+  </nav><img src="Background-Image-1756273936644.jpg"
+           alt="Campus of the college"
+           width="500" height="300">
+
+  <hr>
+
+  <main>
+    <section id="about">
+      <h2>About the College</h2>
+      <p>
+        Welcome to our college information page. Clear headings and sections
+        help visitors find information.
+      </p>
+
+      
+    </section>
+
+    <hr>
+    
+   
+    <section id="courses">
+      <h2>Courses</h2>
+
+      <ul>
+        <li>Introduction to Web Technologies</li>
+        <li>Fundamentals of Computer Science</li>
+        <li>Linear Algebra and Calculus</li>
+        <li>Structured Programming Concepts</li>
+      </ul>
+      <img src="Chitkara-University-Fees-structure-2026-27-UG-Courses.webp"
+    alt="Fee Structure"
+    width="500" height="200">
+
+
+      <p>
+        Visit the
+        <a href="https://www.example.com">
+          college information website
+        </a>
+        to learn more.
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="accessibility">
+      <h2>Accessibility Features</h2>
+
+
+      <ul>
+        <li>Headings organize the page.</li>
+        <li>Alternative text describes the image.</li>
+        <li>Link text explains where the link goes.</li>
+        <li>Labels explain what to enter in form fields.</li>
+      </ul>
+
+      <p>
+        You can press the Tab key on your keyboard to move between links and
+        form fields.
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+      <h2>Contact Form</h2>
+
+      <p>Enter your details below:</p>
+
+      <form>
+        <p>
+          <label for="name">Your name:</label><br>
+          <input type="text" id="name" name="name">
+        </p>
+
+        <p>
+          <label for="email">Your email:</label><br>
+          <input type="email" id="email" name="email">
+        </p>
+        <p>
+            <label for="mobile">Mobile Number:</label><br>
+            <input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required>
+        </p>
+        <p>
+            <label for="gender">Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male"> Male
+            <input type="radio" id="female" name="gender" value="Female"> Female
+            <input type="radio" id="other" name="gender" value="Other"> Other
+        </p>
+
+        <p>
+          <label for="message">Your message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="30"></textarea>
+        </p>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p></p>
+  </footer>
+
+</body>
+</html>

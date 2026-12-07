@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 7
+
+AIM
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+DESCRIPTION
+HTML5 provides built-in validation so that data is checked in the browser before submission. This practical adds validation to the registration form.
+
+CONCEPTS / ELEMENTS COVERED
+required, pattern (regular expressions), min, max, minlength, maxlength, type=email, type=number, type=tel, type=date, placeholder, title

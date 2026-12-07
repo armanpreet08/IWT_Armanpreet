@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 24
+
+AIM
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+DESCRIPTION
+The mini project combines everything learnt in the course into one complete, responsive and deployed website.
+
+CONCEPTS / ELEMENTS COVERED
+HTML5 semantic structure, CSS3 styling, Bootstrap components, forms and validation, responsive design, accessibility, testing, optimization, GitHub Pages deployment

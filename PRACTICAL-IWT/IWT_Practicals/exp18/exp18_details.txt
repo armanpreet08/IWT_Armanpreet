@@ -1,0 +1,11 @@
+Subject      : Internet and Web Technologies (26CSE0106)
+Experiment No: 18
+
+AIM
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+DESCRIPTION
+Bootstrap is a CSS framework with a 12-column responsive grid and ready-made utility classes. This practical creates a page layout using them.
+
+CONCEPTS / ELEMENTS COVERED
+Bootstrap CDN, container / container-fluid, row, col-*, breakpoints (sm, md, lg, xl), utility classes (margin, padding, text, bg, d-flex, border)

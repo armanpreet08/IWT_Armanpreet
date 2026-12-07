@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Registration Form</title>
+
+    <style>
+        body {
+            margin: 30px;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        form {
+            background-color: white;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 500px;
+            border: 1px solid gray;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        input, select, textarea {
+            margin-top: 8px;
+            margin-bottom: 10px;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="password"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>College Student Registration</h1>
+
+<form>
+    <label>Full Name:</label>
+    <input type="text" name="name" placeholder="Enter full name" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" placeholder="Enter email" required>
+
+    <label>Phone Number:</label>
+    <input type="tel" name="phone" placeholder="Enter phone number">
+
+    <label>Date of Birth:</label>
+    <input type="date" name="dob">
+
+    <label>Password:</label>
+    <input type="password" name="password" placeholder="Create password">
+
+
+    <p>Gender:</p>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+
+    <br><br>
+
+    <label>Select Course:</label>
+    <select name="course">
+        <option value="">Choose a course</option>
+        <option>B.Tech CSE</option>
+        <option>B.Tech IT</option>
+        <option>B.Tech ECE</option>
+        <option>BBA</option>
+    </select>
+
+    <p>Hobbies:</p>
+    <input type="checkbox" name="hobbies" value="Sports"> Sports
+    <input type="checkbox" name="hobbies" value="Music"> Music
+    <input type="checkbox" name="hobbies" value="Reading"> Reading
+    <input type="checkbox" name="hobbies" value="Coding"> Coding
+
+    <br><br>
+
+    <label>Address:</label>
+    <textarea name="address" rows="4"
+              placeholder="Enter your address"></textarea>
+
+
+    <button type="submit">Register</button>
+    <button type="reset">Clear Form</button>
+</form>
+
+</body>
+</html>

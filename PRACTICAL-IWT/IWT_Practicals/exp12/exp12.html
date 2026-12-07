@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student profile that demonstrates CSS selectors, specificity, and inheritance.">
+  <title>Student Profile | CSS Selector Showcase</title>
+  <link rel="stylesheet" href="style12.css">
+</head>
+<body>
+  <main class="sheet">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">STUDENT PROFILE <span>•</span> CSS SELECTOR SHOWCASE</p>
+        <h1>Armanpreet Kaur</h1>
+        <p class="subtitle">Curious mind. Thoughtful maker. Future environmental engineer.</p>
+      </div>
+
+      <div class="identity" aria-label="Student identity">
+        <span class="portrait" aria-hidden="true">
+          <svg viewBox="0 0 96 96" role="presentation">
+            <circle cx="48" cy="48" r="48" fill="#ffd7a8"/>
+            <path d="M17 91c3-17 14-25 31-25s28 8 31 25" fill="#356c62"/>
+            <path d="M30 44c0-18 7-28 19-28 14 0 20 11 19 29l-4 15H34z" fill="#49352f"/>
+            <ellipse cx="49" cy="43" rx="17" ry="20" fill="#b97856"/>
+            <path d="M31 40c1-17 8-25 19-25 12 0 19 8 20 23-8-2-13-7-17-12-5 7-12 12-22 14" fill="#49352f"/>
+            <circle cx="43" cy="44" r="1.4" fill="#382b28"/>
+            <circle cx="56" cy="44" r="1.4" fill="#382b28"/>
+            <path d="M45 54q4 3 8 0" fill="none" stroke="#8e4e42" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M40 66l9 10 9-10" fill="#fff4e8"/>
+          </svg>
+        </span>
+        <span class="identity-copy">
+          <strong>BE CSE CORE</strong><br>
+        </span>
+      </div>
+    </header>
+
+    <section class="intro" aria-labelledby="about-title">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <h2 id="about-title">A little about me</h2>
+      </div>
+      <p class="lead">
+        I like asking how everyday systems work—and finding small ways to make them better.
+        At college, that curiosity often leads me from the science lab to the garden, then
+        back to my notebook to connect the dots.
+      </p>
+      <div class="facts" aria-label="Student facts">
+        <p><span>FOCUS</span> Environmental science</p>
+        <p><span>BASED IN</span> Portland, Oregon</p>
+        <p><span>FAVORITE QUESTION</span> “What if we tried…?”</p>
+      </div>
+    </section>
+
+      
+
+    <section class="project" aria-labelledby="project-title">
+      <div class="project-title">
+        <span class="section-number">02</span>
+        <div>
+          <p class="eyebrow">IN PROGRESS · COMMUNITY SCIENCE</p>
+          <h2 id="project-title">Mapping a healthier creek</h2>
+        </div>
+      </div>
+      <div class="project-content">
+        <p>
+          Our team is tracking water clarity and temperature at three points along Cedar Creek.
+          We’re pairing sensor readings with observations of plant and insect life to help our
+          neighborhood understand seasonal changes.
+        </p>
+        <div class="project-meta">
+          <span><b>TEAM</b> 4 students</span>
+          <span><b>NEXT MILESTONE</b> Spring field report</span>
+          <span><b>MY ROLE</b> Data & outreach</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="css-lab" aria-labelledby="lab-title">
+      <div class="lab-heading">
+        <div>
+          <p class="eyebrow">THE CSS BEHIND THIS PAGE</p>
+          <h2 id="lab-title">Selectors, specificity &amp; inheritance</h2>
+        </div>
+        <span class="lab-mark">05 / CSS LAB</span>
+      </div>
+
+      <div class="lab-grid">
+        <div class="selector-list">
+          <p><code>p</code><span><b>Element</b> · styles every paragraph</span></p>
+          <p><code>.course-card</code><span><b>Class</b> · reusable card styling</span></p>
+          <p><code>#about-title</code><span><b>ID</b> · unique section heading</span></p>
+          <p><code>[aria-label]</code><span><b>Attribute</b> · accessible elements</span></p>
+          <p><code>.course-card h3</code><span><b>Combined</b> · heading inside a card</span></p>
+        </div>
+
+        <div class="cascade-demo">
+          <p class="demo-label">SPECIFICITY DEMO · SAME HEADING</p>
+          <div class="cascade-lines">
+            <code>h3 { color: #527166; }</code>
+            <span>0–0–1 · element</span>
+          </div>
+          <div class="cascade-lines">
+            <code>.course-card h3 { color: #24483e; }</code>
+            <span>0–1–1 · class + element</span>
+          </div>
+          <p class="winner">Winning color: <strong>deep green</strong> · higher specificity</p>
+          <p class="inherit-note">
+            <b>Inheritance:</b> <code>body</code> sets the text color and font. Child text
+            inherits both unless a more specific rule overrides them.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
